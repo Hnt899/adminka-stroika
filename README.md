@@ -11,8 +11,9 @@ dem2-main/
 ├── data/                Excel из Прил. 2
 ├── images/              иконки, picture.png, фото товаров
 ├── product_images/      фото, загруженные админом (может быть пустой)
-├── ER_diagram.pdf       ER-диаграмма
-├── flowchart.pdf        блок-схема ГОСТ 19.701-90
+├── ER_diagram.pdf       ER-диаграмма (ваша, из папки диаграммы)
+├── flowchart.pdf        блок-схема (ваша, из папки диаграммы)
+├── диаграммы/           исходники: ER PDF, flowchart.png/pdf, diagram.json
 ├── screenshots.docx     скриншоты работы
 ├── dist/StroiMaterialy.exe
 ├── LOGINS.txt           логины для проверки
