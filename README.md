@@ -64,6 +64,26 @@ build_exe.bat
 
 Результат: `dist/StroiMaterialy.exe`
 
+## Скачать с GitHub (Git Bash на экзамене)
+
+```bash
+git clone https://github.com/Hnt899/stroimaterialy-dem.git
+cd stroimaterialy-dem
+```
+
+Запуск без Python:
+
+```bash
+./dist/StroiMaterialy.exe
+```
+
+Или с Python:
+
+```bash
+pip install -r requirements.txt
+python main.py
+```
+
 ## Вспомогательные скрипты (не обязательны для сдачи)
 
 - `generate_docs.py` — шаблоны PDF/docx
