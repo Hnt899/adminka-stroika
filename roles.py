@@ -1,0 +1,10 @@
+ROLE_GUEST = "Гость"
+ROLE_CLIENT = "Авторизованный клиент"
+ROLE_CLIENT_ALT = "Авторизированный клиент"
+ROLE_MANAGER = "Менеджер"
+ROLE_ADMIN = "Администратор"
+
+MANAGER_ROLES = (ROLE_MANAGER,)
+ADMIN_ROLES = (ROLE_ADMIN,)
+CLIENT_ROLES = (ROLE_CLIENT, ROLE_CLIENT_ALT, "Клиент")
+FILTER_ROLES = MANAGER_ROLES + ADMIN_ROLES
